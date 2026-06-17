@@ -14,3 +14,11 @@ variable "frontend_sg_description" {
     default = "Created sg for frontend instance"
 }
 
+variable "bastion_sg_name" {
+    default = "bastion"
+}
+
+variable "bastion_sg_description" {
+    default = "Created sg for bastion instance"
+}
+
